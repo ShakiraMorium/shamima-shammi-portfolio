@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 615" fill="none">
+  <defs>
+    <linearGradient id="background" x1="48" y1="24" x2="1147" y2="598" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19170F"/>
+      <stop offset="1" stop-color="#090909"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="96" y1="112" x2="947" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5D77A"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="615" rx="28" fill="url(#background)"/>
+  <path d="M736 0h464v615H736z" fill="#11110F"/>
+  <path d="M736 0v615" stroke="#D4AF37" stroke-opacity=".24"/>
+  <circle cx="1056" cy="145" r="178" fill="#D4AF37" fill-opacity=".055"/>
+  <circle cx="1056" cy="145" r="118" stroke="#D4AF37" stroke-opacity=".16"/>
+  <path d="M1056 40v210M951 145h210" stroke="#D4AF37" stroke-opacity=".12"/>
+  <text x="82" y="101" fill="#D4AF37" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4">BACKEND PROJECT</text>
+  <text x="78" y="205" fill="#F7F4E9" font-family="Arial, sans-serif" font-size="76" font-weight="700">Phi_Mart</text>
+  <text x="82" y="251" fill="#BDBDBD" font-family="Arial, sans-serif" font-size="26">E-commerce REST API</text>
+  <rect x="82" y="295" width="303" height="2" fill="url(#gold)" opacity=".8"/>
+  <text x="82" y="350" fill="#E9D890" font-family="Arial, sans-serif" font-size="21" font-weight="700">DJANGO REST FRAMEWORK</text>
+  <g font-family="Consolas, monospace" font-size="18">
+    <text x="82" y="417" fill="#A8A28C">/api/v1/</text>
+    <text x="82" y="455" fill="#F5D77A">products</text>
+    <text x="190" y="455" fill="#AAA">catalog · search · filters</text>
+    <text x="82" y="491" fill="#F5D77A">carts</text>
+    <text x="190" y="491" fill="#AAA">items · quantities</text>
+    <text x="82" y="527" fill="#F5D77A">orders</text>
+    <text x="190" y="527" fill="#AAA">create · cancel · status</text>
+  </g>
+  <g transform="translate(824 291)">
+    <rect width="298" height="191" rx="16" fill="#191919" stroke="#D4AF37" stroke-opacity=".32"/>
+    <circle cx="25" cy="25" r="5" fill="#D4AF37"/>
+    <circle cx="44" cy="25" r="5" fill="#D4AF37" fill-opacity=".5"/>
+    <circle cx="63" cy="25" r="5" fill="#D4AF37" fill-opacity=".25"/>
+    <path d="M22 59h82M22 86h122M22 113h101M22 140h157" stroke="#E8D17A" stroke-linecap="round" stroke-opacity=".82" stroke-width="5"/>
+    <path d="M170 59h103M194 86h79M151 113h122M218 140h55" stroke="#777" stroke-linecap="round" stroke-width="5"/>
+    <text x="22" y="171" fill="#AAA" font-family="Consolas, monospace" font-size="12">API · CATALOG · ORDERS</text>
+  </g>
+  <text x="82" y="578" fill="#85827A" font-family="Arial, sans-serif" font-size="15" letter-spacing="2">ILLUSTRATED PROJECT COVER · NOT A PRODUCT SCREENSHOT</text>
+</svg>

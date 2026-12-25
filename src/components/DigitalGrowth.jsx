@@ -7,8 +7,7 @@ import {
   BarChart3, 
   Layers, 
   Info, 
-  Sparkles,
-  ArrowRight
+  Sparkles
 } from 'lucide-react';
 import { digitalGrowthPillars, growthDisclaimer } from '../data/digitalGrowth';
 

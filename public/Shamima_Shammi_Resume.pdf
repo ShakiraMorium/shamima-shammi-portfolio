@@ -1,47 +1,109 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<< /Type /Catalog /Pages 2 0 R /Lang (en-US) >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 300 >>
+<< /Length 4920 >>
 stream
-BT
-/F1 18 Tf
-50 720 Td
-(SHAMIMA SHAMMI - Full-Stack Developer) Tj
-/F1 11 Tf
-0 -25 Td
-(BBA in Accounting | Python, Django REST Framework, React, PostgreSQL) Tj
-0 -25 Td
-(LinkedIn: https://www.linkedin.com/in/shamima-shammi-59279322a/) Tj
-0 -20 Td
-(GitHub: https://github.com/ShakiraMorium) Tj
-0 -20 Td
-(Email: shamima.shammi.dev@example.com) Tj
-0 -30 Td
-(Visit portfolio to print or save the complete interactive ATS resume.) Tj
-ET
+BT 0.08 0.08 0.08 rg /F2 18 Tf 54 786 Td (SHAMIMA AKTER SHAMMI) Tj ET
+BT 0.53 0.40 0.13 rg /F2 10 Tf 54 761 Td (Full-Stack Web Developer) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 741 Td (Bangladesh) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 730 Td (Email: shamimashammi7@gmail.com) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 719 Td (GitHub: https://github.com/ShakiraMorium) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 708 Td (LinkedIn: https://linkedin.com/in/shamima-shammi-59279322a) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 690 Td () Tj ET
+BT 0.53 0.40 0.13 rg /F2 9 Tf 54 681 Td (PROFESSIONAL SUMMARY) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 666 Td (Full-stack web developer from Bangladesh interested in building responsive web applications and) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 654 Td (practical backend services. Project work includes React interfaces, REST APIs, and database-backed) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 642 Td (applications. Brings a business education, CSE coursework, and a continuous-learning mindset.) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 630 Td () Tj ET
+BT 0.53 0.40 0.13 rg /F2 9 Tf 54 621 Td (TECHNICAL SKILLS) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 606 Td (Frontend: HTML, CSS, JavaScript, React, TypeScript) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 594 Td (Backend: Node.js, Express.js, Python, Django, REST APIs) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 582 Td (Databases: PostgreSQL, MongoDB) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 570 Td (Programming fundamentals: C, C++, Object-Oriented Programming, Data Structures, Algorithms) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 558 Td (Additional: Git, GitHub, API Integration, Database Management, Digital Marketing, Social Media Marketing) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 546 Td () Tj ET
+BT 0.53 0.40 0.13 rg /F2 9 Tf 54 537 Td (EDUCATION AND TRAINING) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 522 Td (BBA in Accounting - Habibullah Bahar University) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 510 Td (Completed CSE program - Phitron) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 498 Td (Full-Stack Web Development - Programming Hero) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 486 Td (Social Media Marketing - Leading Light) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 474 Td () Tj ET
+BT 0.53 0.40 0.13 rg /F2 9 Tf 54 465 Td (SELECTED PROJECTS) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 450 Td () Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 444 Td (EventHive - Event and ticket-booking REST API) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 432 Td (Technologies: Node.js, Express, TypeScript, PostgreSQL, JWT, Zod) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 420 Td (Built event, user, and ticket-booking API modules with attendee and organizer roles.) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 408 Td (GitHub: https://github.com/ShakiraMorium/EventHive) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 396 Td () Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 390 Td (Pet Adoption Shop - React application for pet listings and related user flows) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 378 Td (Technologies: React, JavaScript, Vite, React Router, Axios, Material UI) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 366 Td (Built routed shop, pet detail, cart, order, registration, profile, and dashboard views.) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 354 Td (GitHub: https://github.com/ShakiraMorium/Pet-Adoption-Shop) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 342 Td () Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 336 Td (HopeBridge Charity - Charity and community platform) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 324 Td (Technologies: React, Vite, Django REST Framework, SQLite, PostgreSQL) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 312 Td (Built a full-stack platform for community programs, donations, events, stories, and user accounts.) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 300 Td (GitHub: https://github.com/ShakiraMorium/HopeBridge-Charity) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 288 Td (Live demo: https://frontend-ochre-nine-71.vercel.app) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 276 Td () Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 270 Td (MovieTheater - Movie and television discovery application) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 258 Td (Technologies: React, JavaScript, Vite, TVMaze REST API) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 246 Td (Built show search, genre filtering, sorting, show details, and a locally stored watchlist.) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 234 Td (GitHub: https://github.com/ShakiraMorium/MovieTheater) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 222 Td () Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 216 Td (Library Management - Library records and borrowing API) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 204 Td (Technologies: Python, Django, Django REST Framework) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 192 Td (Built author, book, member, and borrowing records with book borrow and return actions.) Tj ET
+BT 0.45 0.45 0.45 rg /F1 7 Tf 54 28 Td (Shamima Akter Shammi | 1 of 2) Tj ET
 endstream
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 635 >>
+stream
+BT 0.53 0.40 0.13 rg /F2 9 Tf 54 786 Td (SHAMIMA AKTER SHAMMI | RESUME) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 763 Td (GitHub: https://github.com/ShakiraMorium/library-management) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 751 Td () Tj ET
+BT 0.53 0.40 0.13 rg /F2 9 Tf 54 742 Td (CAREER INTEREST) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 727 Td (Interested in junior full-stack development opportunities, collaborative teams, and continued) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 715 Td (professional growth.) Tj ET
+BT 0.08 0.08 0.08 rg /F1 8 Tf 54 703 Td () Tj ET
+BT 0.45 0.45 0.45 rg /F1 7 Tf 54 28 Td (Shamima Akter Shammi | 2 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Title (Shamima Akter Shammi - Resume) /Author (Shamima Akter Shammi) /Producer (Portfolio resume) >>
 endobj
 xref
-0 6
-0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000244 00000 n 
-0000000600 00000 n 
+0 10
+0000000000 65535 f
+0000000009 00000 n
+0000000072 00000 n
+0000000135 00000 n
+0000000271 00000 n
+0000005243 00000 n
+0000005379 00000 n
+0000006065 00000 n
+0000006162 00000 n
+0000006264 00000 n
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 10 /Root 1 0 R /Info 9 0 R >>
 startxref
-670
+6384
 %%EOF

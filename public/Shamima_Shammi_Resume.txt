@@ -1,84 +1,53 @@
-SHAMIMA SHAMMI
-Full-Stack Web Developer | Python & Django Developer | React Developer
-Location: Dhaka, Bangladesh / Open to Remote Worldwide
+SHAMIMA AKTER SHAMMI
+Full-Stack Web Developer
+Bangladesh
 Email: shamimashammi7@gmail.com
-LinkedIn: https://www.linkedin.com/in/shamima-shammi-59279322a/
 GitHub: https://github.com/ShakiraMorium
+LinkedIn: https://linkedin.com/in/shamima-shammi-59279322a
 
-==================================================
 PROFESSIONAL SUMMARY
-==================================================
-Aspiring full-stack web developer passionate about building useful, responsive,
-and user-friendly web applications. Proficient in Python, Django REST Framework,
-React, JavaScript, and PostgreSQL database modeling. Brings a unique analytical
-foundation from a Bachelor of Business Administration (BBA) in Accounting,
-translating into meticulous transactional precision, edge-case vigilance, and
-strong commercial product awareness.
+Full-stack web developer from Bangladesh interested in building responsive web applications and practical backend services. Project work includes React interfaces, REST APIs, and database-backed applications. Brings a business education, CSE coursework, and a continuous-learning mindset.
 
-==================================================
-ACADEMIC EDUCATION
-==================================================
-Bachelor of Business Administration (BBA) in Accounting
-Focus: Financial information systems, analytical auditing, double-entry ledger logic,
-cost accounting, and structured business workflows.
-
-==================================================
-VERIFIED CERTIFICATIONS
-==================================================
-CSE Fundamentals With Phitron (Fall 2024 Semester)
-Issuer: Phitron.io / Programming Hero | Grade: CGPA 3.67
-Validation ID: PHBATCH67881101066 (Verified at https://phitron.io/verification)
-Curriculum: C & C++ Programming, Object-Oriented Programming (OOP),
-Data Structures (Linked Lists, Binary Trees, Heaps), Algorithms (Divide & Conquer,
-Sorting, BFS, DFS, Graph Algorithms), Complexity Analysis.
-
-==================================================
 TECHNICAL SKILLS
-==================================================
-- Frontend: HTML5, CSS3, JavaScript (ES6+), React, JSX, Responsive Web Design, Tailwind CSS
-- Backend: Python, Django, Django REST Framework, RESTful API Development, Auth (JWT/Session)
-- Databases: PostgreSQL, SQL, Relational Database Design, MongoDB
-- Development Tools: Git, GitHub, Visual Studio Code, Swagger / OpenAPI, Deployment Config
-- Computer Science: Object-Oriented Programming (OOP), Data Structures & Algorithms, C, C++
-- Digital Growth: Technical SEO, Conversion Rate Optimization (CRO), Meta Ads Manager principles
+Frontend: HTML, CSS, JavaScript, React, TypeScript
+Backend: Node.js, Express.js, Python, Django, REST APIs
+Databases: PostgreSQL, MongoDB
+Programming fundamentals: C, C++, Object-Oriented Programming, Data Structures, Algorithms
+Additional: Git, GitHub, API Integration, Database Management, Digital Marketing, Social Media Marketing
 
-==================================================
-TECHNICAL PROJECTS
-==================================================
-1. Pet Adoption E-Commerce Platform [In Progress / Prototype]
-   Stack: React, JavaScript, Python, Django REST Framework, PostgreSQL, Tailwind CSS
-   - Architected decoupled architecture connecting animal shelter listings with adopters.
-   - Built dynamic multi-parameter filtering (species, breed, age, health verification tags).
-   - Designed normalized PostgreSQL schema for applications, medical tags, and users.
-   - Implemented structured multi-step adoption application workflow.
-   Repo: https://github.com/ShakiraMorium
+EDUCATION AND TRAINING
+BBA in Accounting — Habibullah Bahar University
+Completed CSE program — Phitron
+Full-Stack Web Development — Programming Hero
+Social Media Marketing — Leading Light
 
-2. Event Management & Registration System [Prototype]
-   Stack: Python, Django, HTML5, CSS3, JavaScript, PostgreSQL
-   - Engineered role-based access control (RBAC) separating event organizers from attendees.
-   - Implemented concurrency protection locking seats to prevent overbooking venue capacity.
-   - Developed organizer analytics dashboard displaying real-time RSVP counts.
-   Repo: https://github.com/ShakiraMorium
+SELECTED PROJECTS
 
-3. Modern E-Commerce Web Application [Prototype]
-   Stack: React, JavaScript, Tailwind CSS, REST APIs
-   - Built responsive storefront with instant client-side product filtering and search.
-   - Managed persistent shopping cart state via React Context and LocalStorage API.
-   - Solved financial precision issues using integer-cent currency calculations.
-   Repo: https://github.com/ShakiraMorium
+EventHive — Event and ticket-booking REST API
+Technologies: Node.js, Express, TypeScript, PostgreSQL, JWT, Zod
+Built event, user, and ticket-booking API modules with attendee and organizer roles.
+GitHub: https://github.com/ShakiraMorium/EventHive
 
-==================================================
-CORE ENGINEERING ATTRIBUTES
-==================================================
-- Willingness to Learn: Continual student of documentation, best practices, and new technologies.
-- Structured Problem Solving: Methodical 6-step cycle (Understand, Plan, Build, Integrate, Test, Deploy).
-- Attention to Detail: Honed by accounting background to prioritize data accuracy and validation.
-- Collaborative Communication: Transparent updates, clean git hygiene, and empathetic teamwork.
-- Maintainable Code: Focused on modular component design, clean syntax, and readable structure.
+Pet Adoption Shop — React application for pet listings and related user flows
+Technologies: React, JavaScript, Vite, React Router, Axios, Material UI
+Built routed shop, pet detail, cart, order, registration, profile, and dashboard views.
+GitHub: https://github.com/ShakiraMorium/Pet-Adoption-Shop
 
-==================================================
-CAREER OBJECTIVE
-==================================================
-"I'm seeking an opportunity where I can apply my development knowledge, learn from
-experienced engineers, collaborate with a team, and contribute to building reliable
-digital products."
+HopeBridge Charity — Charity and community platform
+Technologies: React, Vite, Django REST Framework, SQLite, PostgreSQL
+Built a full-stack platform for community programs, donations, events, stories, and user accounts.
+GitHub: https://github.com/ShakiraMorium/HopeBridge-Charity
+Live demo: https://frontend-ochre-nine-71.vercel.app
+
+MovieTheater — Movie and television discovery application
+Technologies: React, JavaScript, Vite, TVMaze REST API
+Built show search, genre filtering, sorting, show details, and a locally stored watchlist.
+GitHub: https://github.com/ShakiraMorium/MovieTheater
+
+Library Management — Library records and borrowing API
+Technologies: Python, Django, Django REST Framework
+Built author, book, member, and borrowing records with book borrow and return actions.
+GitHub: https://github.com/ShakiraMorium/library-management
+
+CAREER INTEREST
+Interested in junior full-stack development opportunities, collaborative teams, and continued professional growth.

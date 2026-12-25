@@ -6,8 +6,7 @@ import {
   Cpu, 
   CheckCircle2, 
   Rocket, 
-  Workflow, 
-  ArrowRight 
+  Workflow
 } from 'lucide-react';
 import { developmentProcess } from '../data/process';
 

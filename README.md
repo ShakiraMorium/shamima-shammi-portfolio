@@ -1,156 +1,49 @@
-# Shamima Shammi — Personal Developer Portfolio
+# Shamima Akter Shammi — Portfolio
 
-> **"Building Digital Experiences. Solving Real Problems. Turning Ideas into Impact."**
+A responsive React portfolio for **Shamima Akter Shammi**, a full-stack web developer from Bangladesh. The site presents her background, skills, education, project repositories, and contact details.
 
-A premium, modern, fully responsive, and production-ready personal portfolio website for **Shamima Shammi**, positioned as a Full-Stack Web Developer, Python & Django Developer, React Developer, and Digital Growth Specialist with a unique academic foundation in **BBA in Accounting**.
+## Technology
 
----
+- React 19 and Vite
+- Tailwind CSS 4 with a small custom CSS design system
+- Lucide icons
 
-## 🌟 Key Features & Architectural Highlights
+## Portfolio sections
 
-### 1. Hero Section & Interactive Three.js Tech Orbit
-- **Central Portrait Anchor:** Shamima's developer portrait placed centrally within the orbital space.
-- **Three.js Dual-Orbit Animation:**
-  - **Inner Orbit (Clockwise):** Core backend & frontend languages (Python, Django, React, JavaScript, PostgreSQL, Git).
-  - **Outer Orbit (Anticlockwise):** Complementary technologies & computer science languages (HTML5, CSS3, Tailwind CSS, C, C++, SQL, MongoDB, Swagger).
-  - Ambient 3D particle dust and additive blending glowing trails.
-  - Interactive skill tooltips on hover and click.
-  - Interactive View Mode toggle: **3D Tech Orbit** visualizer ↔ **IDE Code Terminal** view.
-- **3 Targeted Calls to Action:**
-  - *Explore My Projects* (smooth scroll to projects)
-  - *Download My Resume* (opens ATS-compliant resume modal)
-  - *Let's Connect* (smooth scroll to contact)
-- **Verified Channels:** GitHub profile (`github.com/ShakiraMorium`), LinkedIn, and email copy widget.
+- Home, About, Skills, Blog, Projects, Education, Contact
+- Responsive navigation with active section state
+- Project summaries and detail dialogs linked to public GitHub repositories
+- Resume PDF preview, download, and print actions
+- Contact form that prepares an email in the visitor's mail application
+- Optional introduction-video embed configured in `src/data/personalInfo.js`
 
-### 2. About Me & Academic Education (BBA in Accounting)
-- **Authentic Personal Narrative:** Aspiring full-stack developer committed to continuous growth.
-- **Academic Degree Synergy:** Highlights how a **Bachelor of Business Administration (BBA) in Accounting** reinforces software engineering:
-  - Financial data accuracy and double-entry ledger logic applied to transactional state and relational databases.
-  - Structured audit and edge-case testing mindset.
-  - Alignment of technical software features with real business ROI and operational efficiency.
-- **Editable Career Objective:** Clear statement targeting junior/entry-level engineering opportunities.
+## Featured projects
 
-### 3. Technical Skills (No Arbitrary Percentages)
-- Categorized into:
-  - **Frontend Development:** HTML5, CSS3, JavaScript (ES6+), React, JSX, Responsive Design, Tailwind CSS
-  - **Backend Development:** Python, Django, Django REST Framework, RESTful APIs, Auth
-  - **Databases:** PostgreSQL, SQL, Database Design, MongoDB
-  - **Development Tools:** Git, GitHub, VS Code, Swagger / OpenAPI, Deployment Config
-  - **Computer Science:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), C, C++
-  - **Additional Growth Domains:** Machine Learning, AI-Assisted Development, Cloud Computing, Digital Marketing, Meta Ads Manager
-- Clear competency status pills: **"Comfortable using"**, **"Currently learning"**, and **"Exploring"** (zero misleading progress bars).
+Project descriptions and links are based on the public repositories:
 
-### 4. Featured Projects with Front-Page UI Previews & 15-Point Case Studies
-1. **Pet Adoption E-Commerce Platform** (`React`, `Python`, `Django REST Framework`, `PostgreSQL`) — *In Progress*
-2. **Event Management & Registration System** (`Python`, `Django`, `HTML5`, `CSS3`, `JavaScript`, `PostgreSQL`) — *Prototype*
-3. **Modern E-Commerce Web Application** (`React`, `JavaScript`, `Tailwind CSS`, `REST APIs`) — *Prototype*
+- [EventHive](https://github.com/ShakiraMorium/EventHive) — TypeScript and Express event and ticket-booking API
+- [Pet Adoption Shop](https://github.com/ShakiraMorium/Pet-Adoption-Shop) — React pet adoption storefront
+- [HopeBridge Charity](https://github.com/ShakiraMorium/HopeBridge-Charity) — React and Django charity platform
+- [MovieTheater](https://github.com/ShakiraMorium/MovieTheater) — React and TVMaze discovery application
+- [Library Management](https://github.com/ShakiraMorium/library-management) — Django REST Framework library API
+- [North-Vibe](https://github.com/ShakiraMorium/North-Vibe) — Next.js streetwear storefront prototype with an interactive canvas rack, product catalog, and browser-stored shopping bag
 
-- **Front-Page UI Preview:** High-resolution clean application mockup screenshots (`/assets/project-*.jpg`) with zoom modal inspection.
-- **15-Point Case Study Modal:**
-  1. Project overview
-  2. Problem statement
-  3. Project objectives
-  4. User requirements
-  5. Technical architecture
-  6. Frontend implementation
-  7. Backend implementation
-  8. Database structure (PostgreSQL relational models)
-  9. API design (versioned endpoints and payloads)
-  10. Important technical challenges
-  11. Solutions implemented
-  12. Security considerations (JWT/Session auth, CORS, CSRF, validation)
-  13. Testing approach
-  14. Future improvements
-  15. GitHub repository & live staging verification
+Repository images are used when available; the portfolio does not substitute synthetic project screenshots. The hero illustration is an original local SVG.
 
-### 5. My Development Journey & Team Qualities
-- Educational milestones from CS fundamentals (C/C++) to modern full-stack development (Django + React).
-- **"What I Bring to a Development Team":** Willingness to learn, structured problem solving, attention to detail, clear communication, collaborative teamwork, adaptability, and maintainable code.
+## Resume
 
-### 6. Methodical 6-Stage Development Process
-- **01. Understand** → **02. Plan** → **03. Build** → **04. Integrate** → **05. Test** → **06. Deploy**
-- Interactive responsive horizontal timeline on desktop and vertical timeline on mobile.
+The replaceable resume files live in `public/`:
 
-### 7. Digital Growth & Marketing (Separately Positioned)
-- SEO fundamentals, conversion optimization (CRO), Meta Ads Manager principles, audience research, marketing analytics, and funnel architecture.
-- Clear disclaimer distinguishing study and personal projects from third-party agency claims.
+- `Shamima_Shammi_Resume.pdf`
+- `Shamima_Shammi_Resume.txt`
 
-### 8. Contact Section & Interactive Validation
-- Input fields: Name, Email, Subject, Message.
-- Real-time client-side error states and accessible ARIA attributes.
-- Transparent demonstration mode with one-click direct fallback to default email client (`mailto:`).
+Replace the PDF at the same path to keep the site preview and download links working.
 
-### 9. ATS Resume Modal & Multi-Format Download
-- Single-column ATS-optimized resume modal.
-- One-click **Print / Save as PDF** with print-specific stylesheet.
-- Plain-text download (`/Shamima_Shammi_Resume.txt`).
-- Downloadable resume template (`/Shamima_Shammi_Resume.pdf`).
+## Run locally
 
----
+```sh
+npm install
+npm run dev
+```
 
-## 💻 Tech Stack
-
-- **Framework:** React 19 + Vite 8
-- **3D Graphics & Animations:** Three.js (`three`)
-- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`) + Vanilla CSS glassmorphism & gradients
-- **Icons:** Lucide React (`lucide-react`) + Custom SVG brand icons
-- **Typography:** Plus Jakarta Sans & JetBrains Mono (via Google Fonts)
-
----
-
-## 🚀 Local Development Setup
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/ShakiraMorium/shamima-shammi-portfolio.git
-   cd shamima-shammi-portfolio
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Run the local development server:**
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:5173](http://localhost:5173) in your browser.
-
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
-   The production-ready static bundle will be generated in `dist/`.
-
-5. **Preview production build:**
-   ```bash
-   npm run preview
-   ```
-
----
-
-## 📋 Personal Details Checklist for Shamima
-
-Before deploying to your custom domain, customize these placeholders:
-
-- [ ] **Email Address:** Update `shamima.shammi.dev@example.com` in `src/data/personalInfo.js` and `public/Shamima_Shammi_Resume.txt` with your verified email.
-- [ ] **University Name:** In `src/data/personalInfo.js` and `src/data/journey.js`, replace `[University Degree]` with the actual name of your university.
-- [ ] **Live Project URLs:** As you deploy live staging or production versions of your Pet Adoption, Event Management, and E-Commerce platforms, update `demoUrl` in `src/data/projects.js`.
-- [ ] **Custom Resume PDF:** If you have an existing PDF resume, replace `public/Shamima_Shammi_Resume.pdf` with your custom PDF file.
-
----
-
-## 🌐 One-Click Deployment Guide
-
-### Deploying to Vercel:
-1. Push your repository to GitHub.
-2. Sign in to [Vercel](https://vercel.com) and click **"New Project"**.
-3. Select your repository. Vercel automatically detects Vite.
-4. Click **"Deploy"**.
-
-### Deploying to Netlify:
-1. Connect your GitHub repository on [Netlify](https://netlify.com).
-2. Build command: `npm run build`
-3. Publish directory: `dist`
-4. Click **"Deploy site"**.
+Create a production build with `npm run build` and run lint checks with `npm run lint`.

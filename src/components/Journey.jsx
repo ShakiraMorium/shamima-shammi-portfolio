@@ -2,13 +2,9 @@ import React from 'react';
 import { 
   GraduationCap, 
   BookOpen, 
-  Code, 
-  Terminal, 
-  CheckCircle2, 
   Users, 
   Sparkles, 
   Target,
-  ArrowRight,
   ShieldCheck,
   BrainCircuit,
   MessageSquare,

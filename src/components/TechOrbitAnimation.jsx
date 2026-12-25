@@ -1,33 +1,20 @@
 import React, { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { 
-  Sparkles, 
   RotateCw, 
-  RotateCcw, 
-  Info, 
-  CheckCircle2, 
-  Layers,
-  Maximize2
+  RotateCcw
 } from 'lucide-react';
 
-export default function TechOrbitAnimation({ onSelectSkill }) {
-  const mountRef = useRef(null);
-  const [hoveredSkill, setHoveredSkill] = useState(null);
-  const [isPaused, setIsPaused] = useState(false);
-  const [speedMultiplier, setSpeedMultiplier] = useState(1);
-
-  // Inner ring: Clockwise (6 core skills)
-  const innerSkills = [
+const innerSkills = [
     { name: "Python", category: "Backend", color: "#38bdf8", status: "Comfortable using", symbol: "Py" },
     { name: "Django", category: "Backend", color: "#34d399", status: "Comfortable using", symbol: "Dj" },
     { name: "React", category: "Frontend", color: "#60a5fa", status: "Comfortable using", symbol: "Re" },
     { name: "JavaScript", category: "Frontend", color: "#facc15", status: "Comfortable using", symbol: "JS" },
     { name: "PostgreSQL", category: "Database", color: "#818cf8", status: "Comfortable using", symbol: "PG" },
     { name: "Git", category: "Tools", color: "#fb923c", status: "Comfortable using", symbol: "Git" },
-  ];
+];
 
-  // Outer ring: Anticlockwise (8 complementary skills)
-  const outerSkills = [
+const outerSkills = [
     { name: "HTML5", category: "Frontend", color: "#f97316", status: "Comfortable using", symbol: "H5" },
     { name: "CSS3", category: "Frontend", color: "#38bdf8", status: "Comfortable using", symbol: "C3" },
     { name: "Tailwind CSS", category: "Frontend", color: "#2dd4bf", status: "Currently learning", symbol: "TW" },
@@ -36,7 +23,13 @@ export default function TechOrbitAnimation({ onSelectSkill }) {
     { name: "SQL", category: "Database", color: "#c084fc", status: "Comfortable using", symbol: "SQL" },
     { name: "MongoDB", category: "Database", color: "#4ade80", status: "Currently learning", symbol: "MDB" },
     { name: "Swagger", category: "Tools", color: "#34d399", status: "Currently learning", symbol: "API" },
-  ];
+];
+
+export default function TechOrbitAnimation({ onSelectSkill }) {
+  const mountRef = useRef(null);
+  const [hoveredSkill, setHoveredSkill] = useState(null);
+  const [isPaused, setIsPaused] = useState(false);
+  const [speedMultiplier, setSpeedMultiplier] = useState(1);
 
   // State to store calculated 2D screen positions for DOM-rendered crisp badges
   const [innerNodes, setInnerNodes] = useState([]);
@@ -289,9 +282,9 @@ export default function TechOrbitAnimation({ onSelectSkill }) {
       {/* CENTER POINT: Shamima Shammi's Portrait Avatar */}
       <div className="relative z-20 flex flex-col items-center justify-center pointer-events-auto group">
         <div className="relative p-1.5 rounded-full bg-gradient-to-tr from-indigo-500 via-purple-500 to-cyan-400 shadow-[0_0_50px_rgba(99,102,241,0.4)] group-hover:shadow-[0_0_70px_rgba(56,189,248,0.6)] transition-all duration-300">
-          <img 
-            src="/assets/avatar.jpg" 
-            alt="Shamima Shammi - Center of Technology Orbit" 
+          <img
+            src="/assets/developer-avatar.svg"
+            alt="Illustrated developer avatar at the center of the technology orbit"
             className="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-2 border-[#090d16]"
             loading="eager"
           />

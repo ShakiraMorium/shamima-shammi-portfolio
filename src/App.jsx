@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
+import AmbientBackground from './components/AmbientBackground';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
+import Blog from './components/Blog';
 import Projects from './components/Projects';
 import Certificates from './components/Certificates';
 import Journey from './components/Journey';
@@ -30,24 +32,24 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#090d16] text-slate-100 flex flex-col selection:bg-indigo-500/30 selection:text-indigo-200">
-      
+    <div className="portfolio-app">
+      <AmbientBackground />
       {/* Navigation Header */}
       <Navbar onOpenResume={() => setResumeModalOpen(true)} />
 
       {/* Main Content Landmark */}
       <main id="main-content" className="flex-1">
         {/* 1. Hero Section with 3D Tech Orbit around Center Portrait */}
-        <Hero 
-          onOpenResume={() => setResumeModalOpen(true)} 
-          onShowToast={showToast}
-        />
+        <Hero onOpenResume={() => setResumeModalOpen(true)} />
 
         {/* 2. About Me Section (with BBA in Accounting) */}
         <About />
 
         {/* 3. Technical Skills Section (no arbitrary percentages) */}
         <Skills />
+
+        {/* Blog topics and optional introduction video */}
+        <Blog />
 
         {/* 4. Featured Projects Section with Front Page UI Previews */}
         <Projects 
@@ -74,7 +76,7 @@ export default function App() {
       {/* Footer */}
       <Footer onOpenResume={() => setResumeModalOpen(true)} />
 
-      {/* 15-Point Case Study Modal */}
+      {/* Project details modal */}
       {selectedCaseStudy && (
         <CaseStudyModal
           project={selectedCaseStudy}
