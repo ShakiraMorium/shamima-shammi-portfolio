@@ -67,6 +67,7 @@ export default function AmbientBackground() {
       let width = 0;
       let height = 0;
       let elapsed = 0;
+      let scrollProgress = 0;
 
       const draw = () => {
         const positionAttribute = geometry.getAttribute('position');
@@ -75,7 +76,8 @@ export default function AmbientBackground() {
           positions[offset] = xPositions[index] * width - width / 2
             + Math.sin(elapsed + phases[index]) * drifts[index];
           positions[offset + 1] = yPositions[index] * height - height / 2
-            + Math.cos(elapsed * 0.8 + phases[index]) * drifts[index];
+            + Math.cos(elapsed * 0.8 + phases[index]) * drifts[index]
+            - scrollProgress * height * 0.18;
           positions[offset + 2] = 0;
         }
         positionAttribute.needsUpdate = true;
@@ -101,6 +103,12 @@ export default function AmbientBackground() {
         elapsed += 0.006;
         draw();
         animationFrameId = window.requestAnimationFrame(animate);
+      };
+
+      const handleScroll = () => {
+        const scrollRange = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+        scrollProgress = Math.min(window.scrollY / scrollRange, 1);
+        if (reducedMotion) draw();
       };
 
       const stopAnimation = () => {
@@ -135,12 +143,14 @@ export default function AmbientBackground() {
       resize();
       startAnimation();
       window.addEventListener('resize', resize);
+      window.addEventListener('scroll', handleScroll, { passive: true });
       document.addEventListener('visibilitychange', handleVisibilityChange);
       motionQuery.addEventListener('change', handleMotionChange);
 
       cleanup = () => {
         stopAnimation();
         window.removeEventListener('resize', resize);
+        window.removeEventListener('scroll', handleScroll);
         document.removeEventListener('visibilitychange', handleVisibilityChange);
         motionQuery.removeEventListener('change', handleMotionChange);
         geometry.dispose();

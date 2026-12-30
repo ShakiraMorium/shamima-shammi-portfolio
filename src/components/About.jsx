@@ -21,7 +21,14 @@ export default function About() {
         <div className="about-layout">
           <article className="about-story">
             <p className="about-lead">{personalInfo.about.lead}</p>
-            {personalInfo.about.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            <div className="about-story-grid">
+              {personalInfo.about.paragraphs.map((paragraph, index) => (
+                <div className="about-story-step" key={paragraph}>
+                  <span>{String(index + 1).padStart(2, '0')}</span>
+                  <p>{paragraph}</p>
+                </div>
+              ))}
+            </div>
             <a className="text-link" href="#education">Explore my education <ArrowDownRight size={15} /></a>
           </article>
 

@@ -4,6 +4,7 @@ import { projects } from '../data/projects';
 import ProjectCard from './ProjectCard';
 
 const filters = [
+  { id: 'featured', label: 'Featured projects' },
   { id: 'all', label: 'All projects' },
   { id: 'Full-Stack', label: 'Full-stack' },
   { id: 'Frontend', label: 'Frontend' },
@@ -11,10 +12,12 @@ const filters = [
 ];
 
 export default function Projects({ onOpenCaseStudy, onPreviewFrontPage }) {
-  const [filter, setFilter] = useState('all');
-  const filteredProjects = filter === 'all'
-    ? projects
-    : projects.filter(({ category }) => category === filter);
+  const [filter, setFilter] = useState('featured');
+  const filteredProjects = filter === 'featured'
+    ? projects.filter(({ featured }) => featured)
+    : filter === 'all'
+      ? projects
+      : projects.filter(({ category }) => category === filter);
 
   return (
     <section id="projects" className="section-shell section-shell-alt">

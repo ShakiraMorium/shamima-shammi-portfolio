@@ -3,6 +3,7 @@ const github = "https://github.com/ShakiraMorium";
 export const projects = [
   {
     id: "phi-mart",
+    featured: true,
     title: "Phi_Mart",
     category: "Backend",
     status: "Repository project",
@@ -14,6 +15,8 @@ export const projects = [
       "Product reviews and image endpoints, plus JWT authentication routes.",
       "Cart and order workflows, including order cancellation and staff status updates."
     ],
+    errorFaced: "Keeping cart, order, and product behavior consistent across the API boundary.",
+    fixApplied: "Used serializers and viewsets to define the data flow clearly, with transaction-aware order creation and product, cart, and order actions.",
     technologies: ["Python", "Django", "Django REST Framework", "SQLite", "JWT"],
     githubUrl: `${github}/Phi_Mart`,
     demoUrl: null,
@@ -22,6 +25,7 @@ export const projects = [
   },
   {
     id: "eventhive",
+    featured: false,
     title: "EventHive",
     category: "Backend",
     status: "Repository project",
@@ -33,6 +37,8 @@ export const projects = [
       "Create, view, update, and delete events.",
       "Book tickets, view bookings, and cancel bookings."
     ],
+    errorFaced: "Keeping event and ticket-booking data consistent across role-based workflows.",
+    fixApplied: "Separated event, user, and booking modules and used Zod validation with JWT-protected routes.",
     technologies: ["Node.js", "Express", "TypeScript", "PostgreSQL", "JWT", "Zod"],
     githubUrl: `${github}/EventHive`,
     demoUrl: null,
@@ -41,6 +47,7 @@ export const projects = [
   },
   {
     id: "pet-adoption-shop",
+    featured: true,
     title: "Pet Adoption Shop",
     category: "Frontend",
     status: "Repository project",
@@ -52,6 +59,8 @@ export const projects = [
       "Registration, sign-in, profile, and dashboard views.",
       "Private routes and shared application context."
     ],
+    errorFaced: "Sharing account and shopping state while keeping private pages protected.",
+    fixApplied: "Organized shared React context and private routes around reusable shop, account, cart, and order pages.",
     technologies: ["React", "JavaScript", "Vite", "React Router", "Axios", "Material UI"],
     githubUrl: `${github}/Pet-Adoption-Shop`,
     demoUrl: null,
@@ -60,6 +69,7 @@ export const projects = [
   },
   {
     id: "hopebridge-charity",
+    featured: true,
     title: "HopeBridge Charity",
     category: "Full-Stack",
     status: "Live demo",
@@ -71,6 +81,8 @@ export const projects = [
       "Community events, stories, and volunteer information.",
       "User registration, sign-in, profiles, and password recovery."
     ],
+    errorFaced: "Connecting public, account, donation, and volunteer flows across separate React and Django applications.",
+    fixApplied: "Defined Django REST endpoints and integrated them with focused React pages and service modules.",
     technologies: ["React", "Vite", "Django", "Django REST Framework", "SQLite", "PostgreSQL"],
     githubUrl: `${github}/HopeBridge-Charity`,
     demoUrl: "https://frontend-ochre-nine-71.vercel.app",
@@ -79,6 +91,7 @@ export const projects = [
   },
   {
     id: "movie-theater",
+    featured: true,
     title: "MovieTheater",
     category: "Frontend",
     status: "Repository project",
@@ -90,6 +103,8 @@ export const projects = [
       "Filter by genre and sort by rating, date, or title.",
       "Save a watchlist in local storage and view show details."
     ],
+    errorFaced: "Combining remote show data with search, sorting, and a browser-based watchlist.",
+    fixApplied: "Centralized TVMaze API calls and local state, then persisted saved shows in browser local storage.",
     technologies: ["React", "JavaScript", "Vite", "TVMaze REST API", "Local Storage"],
     githubUrl: `${github}/MovieTheater`,
     demoUrl: null,
@@ -98,6 +113,7 @@ export const projects = [
   },
   {
     id: "library-management",
+    featured: false,
     title: "Library Management",
     category: "Backend",
     status: "Repository project",
@@ -109,6 +125,8 @@ export const projects = [
       "Borrowing records linked to books and members.",
       "Borrow and return actions that update book availability."
     ],
+    errorFaced: "Keeping book availability aligned with borrowing and return actions.",
+    fixApplied: "Connected borrowing records to books and members and updated availability through borrow and return endpoints.",
     technologies: ["Python", "Django", "Django REST Framework"],
     githubUrl: `${github}/library-management`,
     demoUrl: null,
@@ -117,6 +135,7 @@ export const projects = [
   },
   {
     id: "north-vibe",
+    featured: false,
     title: "North-Vibe",
     category: "Frontend",
     status: "Storefront prototype",
@@ -128,6 +147,8 @@ export const projects = [
       "Category-filtered catalog with prices, stock indicators, and add-to-bag actions.",
       "Editorial drop, lookbook, brand story, newsletter, and contact sections."
     ],
+    errorFaced: "Keeping interactive canvas selections synchronized with product details and the shopping bag.",
+    fixApplied: "Used shared product state and browser storage so garment selection, bag actions, and saved state stay coordinated.",
     technologies: ["Next.js", "React", "JavaScript", "Tailwind CSS", "Canvas API", "Lucide React"],
     githubUrl: `${github}/North-Vibe`,
     demoUrl: null,

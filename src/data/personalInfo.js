@@ -5,13 +5,13 @@ export const personalInfo = {
   headline: "Thoughtful web experiences, from interface to API.",
   supportingText: "I build responsive web applications and practical backend services. My work spans React interfaces, REST APIs, and data-driven applications, backed by a curious, continuous-learning mindset.",
   tagline: "Building useful digital products with care and curiosity.",
-  introductionVideo: "",
+  introductionVideo: "/videos/personal-introduction.mp4",
   about: {
-    lead: "I'm Shamima Akter Shammi, a full-stack web developer from Bangladesh who enjoys turning practical ideas into clear, useful web experiences.",
+    lead: "My path began with Accounting, where I learned to follow information carefully from a source to a clear result.",
     paragraphs: [
-      "I studied Accounting at Habibullah Bahar University and developed my programming foundations through CSE coursework with Phitron. I continued learning full-stack web development with Programming Hero.",
-      "My learning and project work includes frontend interfaces, backend development, REST APIs, and databases. I also studied social media marketing with Leading Light, which broadened my understanding of how digital products reach people.",
-      "I enjoy building real-world applications, learning from each project, and growing through collaboration. I'm looking for opportunities to contribute to a development team and keep improving as an engineer."
+      "I studied BBA in Accounting at Habibullah Bahar University. That background trained me to value accuracy, organized records, and the reason behind every data point. Later, CSE coursework with Phitron gave me a programming foundation in C, C++, data structures, algorithms, and problem solving.",
+      "The turning point was moving from separate exercises to complete projects with Programming Hero. Building interfaces with React and connecting them to Django or Express APIs made software feel purposeful: a real flow could begin with a user's action and end with stored, useful data.",
+      "Today I build responsive React applications and practical backend services using REST APIs and databases. I am looking for a junior developer role where I can contribute carefully, learn from a team, and grow into an engineer who makes complex systems easier to use."
     ],
     academicEducation: {
       degree: "Bachelor of Business Administration (BBA)",
@@ -45,7 +45,7 @@ export const personalInfo = {
   ],
   socials: {
     github: "https://github.com/ShakiraMorium",
-    linkedin: "https://linkedin.com/in/shamima-shammi-59279322a",
+    linkedin: "https://www.linkedin.com/in/shamima-shammi-59279322a/",
     email: "shamimashammi7@gmail.com",
     location: "Bangladesh",
     availability: "Open to junior developer roles and collaborative opportunities"

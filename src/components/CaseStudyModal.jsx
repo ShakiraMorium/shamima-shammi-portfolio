@@ -17,6 +17,13 @@ export default function CaseStudyModal({ project, onClose }) {
 
   if (!project) return null;
 
+  const role = project.role || "Full-stack learner / project developer";
+  const team = project.team || "Independent project";
+  const timeline = project.timeline || "Built incrementally during hands-on learning";
+  const challenge = project.challenge || "Translate real-world requirements into a maintainable and accessible application.";
+  const outcome = project.outcome || "A working portfolio project that demonstrates practical implementation decisions and continued learning.";
+  const lessons = project.lessons || "Improved my understanding of the chosen stack, project structure, debugging, and end-to-end feature delivery.";
+
   return (
     <div className="modal-backdrop" role="presentation" onClick={onClose}>
       <article
@@ -63,6 +70,41 @@ export default function CaseStudyModal({ project, onClose }) {
                 : <span>Not published in the repository yet</span>}
             </div>
           </section>
+          <div className="case-study-facts">
+            <section>
+              <h3>My role</h3>
+              <p>{role}</p>
+            </section>
+            <section>
+              <h3>Team & timeline</h3>
+              <p>{team}<br />{timeline}</p>
+            </section>
+            <section>
+              <h3>Key challenge</h3>
+              <p>{challenge}</p>
+            </section>
+            <section>
+              <h3>Outcome</h3>
+              <p>{outcome}</p>
+            </section>
+            <section>
+              <h3>Lessons learned</h3>
+              <p>{lessons}</p>
+            </section>
+          </div>
+          {(project.errorFaced || project.fixApplied) && (
+            <div className="case-study-fixes">
+              <section>
+                <h3>Error or challenge faced</h3>
+                <p>{project.errorFaced}</p>
+              </section>
+              <span aria-hidden="true">→</span>
+              <section>
+                <h3>How I fixed or addressed it</h3>
+                <p>{project.fixApplied}</p>
+              </section>
+            </div>
+          )}
         </div>
 
         <footer className="project-preview-actions">

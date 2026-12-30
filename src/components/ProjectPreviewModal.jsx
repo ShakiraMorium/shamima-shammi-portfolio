@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { ArrowUpRight, Code2, ExternalLink, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, Code2, ExternalLink, X } from 'lucide-react';
 
 export default function ProjectPreviewModal({ project, onClose }) {
   useEffect(() => {
@@ -48,16 +48,9 @@ export default function ProjectPreviewModal({ project, onClose }) {
               <p>No authentic project image is available in the public repository.</p>
             </div>
           )}
-          <div>
+          <div className="project-preview-summary">
             <span className="project-category">{project.category} · {project.status}</span>
             <p className="project-overview">{project.overview}</p>
-            <h3>Problem addressed</h3>
-            <p>{project.problem}</p>
-            <h3>My contribution</h3>
-            <p>{project.contribution}</p>
-            <ul>
-              {project.features.map((feature) => <li key={feature}>{feature}</li>)}
-            </ul>
             <div className="project-tech-list">
               {project.technologies.map((technology) => <span key={technology}>{technology}</span>)}
             </div>
@@ -65,6 +58,9 @@ export default function ProjectPreviewModal({ project, onClose }) {
         </div>
 
         <div className="project-preview-actions">
+          <button type="button" onClick={onClose}>
+            <ArrowLeft size={14} /> Back
+          </button>
           <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
             View repository <ArrowUpRight size={15} />
           </a>

@@ -7,15 +7,16 @@ A responsive React portfolio for **Shamima Akter Shammi**, a full-stack web deve
 - React 19 and Vite
 - Tailwind CSS 4 with a small custom CSS design system
 - Lucide icons
+- Three.js
 
 ## Portfolio sections
 
-- Home, About, Skills, Blog, Projects, Education, Contact
-- Responsive navigation with active section state
+- Home, About, Skills, Projects, Blog, My Edge, Education, Journey, Development Process, Digital Growth, FAQ, Contact
+- Responsive navigation for Home, About, Skills, Blog, Projects, and Contact
 - Project summaries and detail dialogs linked to public GitHub repositories
 - Resume PDF preview, download, and print actions
 - Contact form that prepares an email in the visitor's mail application
-- Optional introduction-video embed configured in `src/data/personalInfo.js`
+- Responsive local video players for the blog stories and personal introduction
 
 ## Featured projects
 
@@ -28,7 +29,9 @@ Project descriptions and links are based on the public repositories:
 - [Library Management](https://github.com/ShakiraMorium/library-management) — Django REST Framework library API
 - [North-Vibe](https://github.com/ShakiraMorium/North-Vibe) — Next.js streetwear storefront prototype with an interactive canvas rack, product catalog, and browser-stored shopping bag
 
-Repository images are used when available; the portfolio does not substitute synthetic project screenshots. The hero illustration is an original local SVG.
+Repository images are used when available; the portfolio does not substitute synthetic project screenshots. The hero portrait is stored in `public/assets/`.
+
+Video files are stored in `public/videos/`. The personal introduction video path is configured by `introductionVideo` in `src/data/personalInfo.js`.
 
 ## Resume
 

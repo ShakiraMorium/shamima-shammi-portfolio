@@ -17,7 +17,7 @@ export default function Certificates() {
 
         <div className="education-grid">
           {personalInfo.education.map(({ title, institution, type }) => (
-            <article className="education-card" key={`${title}-${institution}`}>
+            <article className="education-card" key={`${title}-${institution}`} data-scroll-reveal>
               <span className="education-card-icon"><GraduationCap size={18} /></span>
               <span className="project-category">{type}</span>
               <h3>{title}</h3>

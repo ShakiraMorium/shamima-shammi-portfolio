@@ -9,6 +9,8 @@ const links = [
   ['Blog', '#blog'],
   ['Projects', '#projects'],
   ['Education', '#education'],
+  ['My Edge', '#unique'],
+  ['FAQ', '#faq'],
   ['Contact', '#contact']
 ];
 
