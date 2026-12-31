@@ -62,15 +62,12 @@ export default function App() {
     <div className="portfolio-app">
       <AmbientBackground />
       {/* Navigation Header */}
-      <Navbar onOpenResume={() => setResumeModalOpen(true)} />
+      <Navbar />
 
       {/* Main Content Landmark */}
       <main id="main-content" className="flex-1">
         {/* 1. Hero Section with 3D Tech Orbit around Center Portrait */}
-        <Hero
-          onOpenResume={() => setResumeModalOpen(true)}
-          onOpenPortfolioTour={() => setPortfolioTourOpen(true)}
-        />
+        <Hero onOpenPortfolioTour={() => setPortfolioTourOpen(true)} />
 
         {/* 2. About Me Section (with BBA in Accounting) */}
         <About />

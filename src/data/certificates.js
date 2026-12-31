@@ -1,3 +1,5 @@
+import { publicAsset } from '../utils/publicAsset';
+
 export const certificates = [
   {
     id: "phitron-cse-fundamentals-2024",
@@ -9,7 +11,7 @@ export const certificates = [
     grade: "CGPA 3.67",
     validationNumber: "PHBATCH67881101066",
     verificationUrl: "https://phitron.io/verification",
-    image: "/assets/certificate-phitron-cse.png",
+    image: publicAsset("assets/certificate-phitron-cse.png"),
     status: "Verified Credential",
     statusColor: "bg-emerald-500/10 text-emerald-400 border-emerald-500/30",
     signatories: [

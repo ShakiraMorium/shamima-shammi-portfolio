@@ -14,7 +14,7 @@ A responsive React portfolio for **Shamima Akter Shammi**, a full-stack web deve
 - Home, About, Skills, Projects, Blog, My Edge, Education, Journey, Development Process, Digital Growth, FAQ, Contact
 - Responsive navigation for Home, About, Skills, Blog, Projects, and Contact
 - Project summaries and detail dialogs linked to public GitHub repositories
-- Resume PDF preview, download, and print actions
+- One-click Resume / CV PDF download, plus resume preview and print actions in the footer
 - Contact form that prepares an email in the visitor's mail application
 - Responsive local video players for the blog stories and personal introduction
 
@@ -29,9 +29,15 @@ Project descriptions and links are based on the public repositories:
 - [Library Management](https://github.com/ShakiraMorium/library-management) — Django REST Framework library API
 - [North-Vibe](https://github.com/ShakiraMorium/North-Vibe) — Next.js streetwear storefront prototype with an interactive canvas rack, product catalog, and browser-stored shopping bag
 
-Repository images are used when available; the portfolio does not substitute synthetic project screenshots. The hero portrait is stored in `public/assets/`.
+Project cards use available logos, illustrative previews, or project-related images; visuals are not necessarily screenshots from a running application. The hero portrait is stored in `public/assets/`.
 
 Video files are stored in `public/videos/`. The personal introduction video path is configured by `introductionVideo` in `src/data/personalInfo.js`.
+
+## Deployment
+
+GitHub Actions builds use the repository subpath for GitHub Pages, while local and Vercel builds use the site root. Public images, videos, and the resume use Vite's configured base path.
+
+The three local videos total about 119 MB, which exceeds the 100 MB source-upload limit for Vercel Hobby CLI deployments. Reduce the media payload or use separately hosted video files before deploying with `deploy-vercel.bat`.
 
 ## Resume
 

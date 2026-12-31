@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Download, Menu, X } from 'lucide-react';
 import { personalInfo } from '../data/personalInfo';
+import { publicAsset } from '../utils/publicAsset';
 
 const navLinks = [
   { name: 'Home', id: 'hero' },
@@ -11,7 +12,7 @@ const navLinks = [
   { name: 'Contact', id: 'contact' }
 ];
 
-export default function Navbar({ onOpenResume }) {
+export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('hero');
@@ -75,9 +76,9 @@ export default function Navbar({ onOpenResume }) {
           ))}
         </nav>
 
-        <button type="button" className="nav-resume-button" onClick={onOpenResume}>
+        <a className="nav-resume-button" href={publicAsset('Shamima_Shammi_Resume.pdf')} download="Shamima_Akter_Shammi_Resume.pdf">
           <Download size={15} /> <span>Resume / CV</span>
-        </button>
+        </a>
 
         <button
           type="button"
@@ -104,9 +105,9 @@ export default function Navbar({ onOpenResume }) {
               {name}
             </a>
           ))}
-          <button type="button" className="button-primary" onClick={() => { closeMenu(); onOpenResume(); }}>
+          <a className="button-primary" href={publicAsset('Shamima_Shammi_Resume.pdf')} download="Shamima_Akter_Shammi_Resume.pdf" onClick={closeMenu}>
             <Download size={15} /> Resume / CV
-          </button>
+          </a>
         </nav>
       )}
     </header>

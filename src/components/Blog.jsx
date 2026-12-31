@@ -1,19 +1,76 @@
-import React from 'react';
-import { ArrowUpRight, BookOpen, Camera, Clock3 } from 'lucide-react';
+import React, { useRef, useState } from 'react';
+import { ArrowUpRight, BookOpen, Camera, Clock3, Pause, Play } from 'lucide-react';
 import { personalInfo } from '../data/personalInfo';
+import { publicAsset } from '../utils/publicAsset';
 
 const stories = [
   {
     title: "How accounting led me toward code",
     label: "Where I started",
-    video: "/videos/blog-1.mp4"
+    video: publicAsset("videos/blog-1.mp4")
   },
   {
     title: "Using social media and SEO to connect with audiences",
     label: "Social media marketing",
-    video: "/videos/blog-2.mp4"
+    video: publicAsset("videos/blog-2.mp4")
   }
 ];
+
+function BlogStoryVideo({ story }) {
+  const videoRef = useRef(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [playbackError, setPlaybackError] = useState('');
+
+  const togglePlayback = () => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    setPlaybackError('');
+    if (!video.paused) {
+      video.pause();
+      return;
+    }
+
+    video.play().catch((error) => {
+      if (error.name === 'AbortError') return;
+      console.error(`Unable to play blog video "${story.title}".`, error);
+      setPlaybackError('Playback could not start. Check your connection and try again.');
+    });
+  };
+
+  return (
+    <div>
+      <video
+        ref={videoRef}
+        className="blog-story-video"
+        controls
+        preload="metadata"
+        playsInline
+        aria-label={`Video: ${story.title}`}
+        onPlay={() => setIsPlaying(true)}
+        onPause={() => setIsPlaying(false)}
+        onEnded={() => setIsPlaying(false)}
+        onError={() => {
+          setIsPlaying(false);
+          setPlaybackError('This video could not load. Check your connection and reload the page.');
+        }}
+      >
+        <source src={story.video} type="video/mp4" />
+        Your browser does not support the video element.
+      </video>
+      <button
+        className="blog-story-play-button"
+        type="button"
+        onClick={togglePlayback}
+        aria-label={`${isPlaying ? 'Pause' : 'Play'} video: ${story.title}`}
+      >
+        {isPlaying ? <Pause size={14} /> : <Play size={14} fill="currentColor" />}
+        {isPlaying ? 'Pause video' : 'Play video'}
+      </button>
+      {playbackError && <p className="blog-story-playback-error" role="alert">{playbackError}</p>}
+    </div>
+  );
+}
 
 export default function Blog() {
   const videoUrl = personalInfo.introductionVideo;
@@ -44,16 +101,7 @@ export default function Blog() {
                   <span>{story.label}</span>
                   <h4>{story.title}</h4>
                   {story.video && (
-                    <video
-                      className="blog-story-video"
-                      controls
-                      preload="metadata"
-                      playsInline
-                      aria-label={`Video: ${story.title}`}
-                    >
-                      <source src={story.video} type="video/mp4" />
-                      Your browser does not support the video element.
-                    </video>
+                    <BlogStoryVideo story={story} />
                   )}
                 </article>
               ))}

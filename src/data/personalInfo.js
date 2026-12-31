@@ -1,3 +1,5 @@
+import { publicAsset } from '../utils/publicAsset';
+
 export const personalInfo = {
   name: "Shamima Akter Shammi",
   brand: "SHAMMI",
@@ -5,7 +7,7 @@ export const personalInfo = {
   headline: "Thoughtful web experiences, from interface to API.",
   supportingText: "I build responsive web applications and practical backend services. My work spans React interfaces, REST APIs, and data-driven applications, backed by a curious, continuous-learning mindset.",
   tagline: "Building useful digital products with care and curiosity.",
-  introductionVideo: "/videos/personal-introduction.mp4",
+  introductionVideo: publicAsset("videos/personal-introduction.mp4"),
   about: {
     lead: "My path began with Accounting, where I learned to follow information carefully from a source to a clear result.",
     paragraphs: [

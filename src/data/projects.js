@@ -1,3 +1,5 @@
+import { publicAsset } from '../utils/publicAsset';
+
 const github = "https://github.com/ShakiraMorium";
 
 export const projects = [
@@ -20,7 +22,7 @@ export const projects = [
     technologies: ["Python", "Django", "Django REST Framework", "SQLite", "JWT"],
     githubUrl: `${github}/Phi_Mart`,
     demoUrl: null,
-    image: "/assets/project-phi-mart.svg",
+    image: publicAsset("assets/project-phi-mart.svg"),
     imageAlt: "Illustrated Phi_Mart Django REST API project cover, not an application screenshot"
   },
   {
@@ -64,7 +66,7 @@ export const projects = [
     technologies: ["React", "JavaScript", "Vite", "React Router", "Axios", "Material UI"],
     githubUrl: `${github}/Pet-Adoption-Shop`,
     demoUrl: null,
-    image: "/assets/project-pet-adoption-logo.png",
+    image: publicAsset("assets/project-pet-adoption-logo.png"),
     imageAlt: "Pet Adoption Shop project logo from its GitHub repository"
   },
   {
@@ -86,7 +88,7 @@ export const projects = [
     technologies: ["React", "Vite", "Django", "Django REST Framework", "SQLite", "PostgreSQL"],
     githubUrl: `${github}/HopeBridge-Charity`,
     demoUrl: "https://frontend-ochre-nine-71.vercel.app",
-    image: "/assets/project-hopebridge.jpg",
+    image: publicAsset("assets/project-hopebridge.jpg"),
     imageAlt: "Clean water initiative image used in the HopeBridge Charity project"
   },
   {
@@ -108,7 +110,7 @@ export const projects = [
     technologies: ["React", "JavaScript", "Vite", "TVMaze REST API", "Local Storage"],
     githubUrl: `${github}/MovieTheater`,
     demoUrl: null,
-    image: "/assets/movie.png",
+    image: publicAsset("assets/movie.png"),
     imageAlt: "MovieTheater landing page promoting movie and television discovery with search and watchlist features"
   },
   {
@@ -152,7 +154,7 @@ export const projects = [
     technologies: ["Next.js", "React", "JavaScript", "Tailwind CSS", "Canvas API", "Lucide React"],
     githubUrl: `${github}/North-Vibe`,
     demoUrl: null,
-    image: "/assets/northvibe.webp",
+    image: publicAsset("assets/northvibe.webp"),
     imageAlt: "North-Vibe logo in metallic lettering with a cyan-lit mountain emblem on a dark background"
   }
 ];

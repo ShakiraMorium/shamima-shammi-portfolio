@@ -1,9 +1,10 @@
 import React from 'react';
-import { ArrowDownRight, ArrowUpRight, Download, MapPin, Play } from 'lucide-react';
+import { ArrowUpRight, MapPin, Play } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 import { personalInfo } from '../data/personalInfo';
+import { publicAsset } from '../utils/publicAsset';
 
-export default function Hero({ onOpenResume, onOpenPortfolioTour }) {
+export default function Hero({ onOpenPortfolioTour }) {
   return (
     <section id="hero" className="hero-section">
       <div className="hero-container">
@@ -16,11 +17,6 @@ export default function Hero({ onOpenResume, onOpenPortfolioTour }) {
           <div className="hero-actions">
             <button className="button-primary hero-tour-button" type="button" onClick={onOpenPortfolioTour}>
               <Play size={15} fill="currentColor" /> Explore Portfolio
-            </button>
-            <a className="button-secondary" href="#projects">View Projects <ArrowDownRight size={17} /></a>
-            <a className="button-secondary" href="#contact">Contact Me <ArrowUpRight size={16} /></a>
-            <button className="button-quiet" type="button" onClick={onOpenResume}>
-              <Download size={16} /> Resume
             </button>
           </div>
 
@@ -37,7 +33,7 @@ export default function Hero({ onOpenResume, onOpenPortfolioTour }) {
         <div className="hero-art">
           <div className="hero-art-frame">
             <img
-              src="/assets/github-avatar-professional.jpg"
+              src={publicAsset("assets/github-avatar-professional.jpg")}
               alt="Portrait of Shamima Akter Shammi"
               width="555"
               height="555"

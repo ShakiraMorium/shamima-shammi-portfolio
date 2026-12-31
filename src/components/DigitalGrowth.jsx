@@ -47,12 +47,12 @@ export default function DigitalGrowth() {
           </p>
         </div>
 
-        {/* 6 Growth Pillars Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Marketing learning cards */}
+        <div className="grid grid-cols-1 md:grid-cols-2 items-stretch gap-6 max-w-5xl mx-auto">
           {digitalGrowthPillars.map((pillar) => (
             <div 
               key={pillar.id}
-              className="glass-card p-6 rounded-2xl group space-y-3 cursor-default"
+              className="glass-card h-full p-6 rounded-2xl group space-y-3 cursor-default"
             >
               <div className="p-3 rounded-xl bg-slate-800/90 w-fit group-hover:scale-110 group-hover:bg-purple-600/20 group-hover:shadow-lg group-hover:shadow-purple-500/20 transition-all duration-300">
                 {pillarIcons[pillar.icon] || <TrendingUp className="w-5 h-5 text-indigo-400" />}

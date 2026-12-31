@@ -4,6 +4,7 @@ import {
   RotateCw, 
   RotateCcw
 } from 'lucide-react';
+import { publicAsset } from '../utils/publicAsset';
 
 const innerSkills = [
     { name: "Python", category: "Backend", color: "#38bdf8", status: "Comfortable using", symbol: "Py" },
@@ -283,7 +284,7 @@ export default function TechOrbitAnimation({ onSelectSkill }) {
       <div className="relative z-20 flex flex-col items-center justify-center pointer-events-auto group">
         <div className="relative p-1.5 rounded-full bg-gradient-to-tr from-indigo-500 via-purple-500 to-cyan-400 shadow-[0_0_50px_rgba(99,102,241,0.4)] group-hover:shadow-[0_0_70px_rgba(56,189,248,0.6)] transition-all duration-300">
           <img
-            src="/assets/developer-avatar.svg"
+            src={publicAsset("assets/developer-avatar.svg")}
             alt="Illustrated developer avatar at the center of the technology orbit"
             className="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-2 border-[#090d16]"
             loading="eager"

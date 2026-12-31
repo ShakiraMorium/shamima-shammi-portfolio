@@ -1,8 +1,9 @@
 import React, { useEffect, useRef } from 'react';
 import { Download, ExternalLink, FileText, Printer, X } from 'lucide-react';
 import { personalInfo } from '../data/personalInfo';
+import { publicAsset } from '../utils/publicAsset';
 
-const resumeUrl = '/Shamima_Shammi_Resume.pdf';
+const resumeUrl = publicAsset('Shamima_Shammi_Resume.pdf');
 
 export default function ResumeModal({ onClose }) {
   const previewRef = useRef(null);

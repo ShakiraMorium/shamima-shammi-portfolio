@@ -1,5 +1,5 @@
 import React from 'react';
-import { BadgeCheck, Languages, ListChecks, Sparkles } from 'lucide-react';
+import { ArrowRight, BadgeCheck, Database, Languages, ListChecks, PanelsTopLeft, ShieldCheck, Sparkles } from 'lucide-react';
 
 const strengths = [
   {
@@ -19,6 +19,12 @@ const strengths = [
   }
 ];
 
+const workflowSteps = [
+  { id: 'data', icon: Database, label: '01 / DATA', title: 'Map the data', detail: 'Records & state' },
+  { id: 'rules', icon: ShieldCheck, label: '02 / RULES', title: 'Set the rules', detail: 'Validation & access' },
+  { id: 'interface', icon: PanelsTopLeft, label: '03 / UI', title: 'Shape the screen', detail: 'Clear user flow' }
+];
+
 export default function Unique() {
   return (
     <section id="unique" className="section-shell section-shell-alt unique-section">
@@ -35,6 +41,27 @@ export default function Unique() {
                 <span className="unique-card-number">{String(index + 1).padStart(2, '0')}</span>
                 <span className="skill-icon unique-icon"><Icon size={19} /></span>
               </div>
+              {index === 0 && (
+                <div
+                  className="unique-flow"
+                  role="img"
+                  aria-label="A three-step workflow: map the data, set validation and access rules, then shape the interface."
+                >
+                  {workflowSteps.map(({ id, icon: StepIcon, label, title, detail }, stepIndex) => (
+                    <React.Fragment key={id}>
+                      <div className={`unique-flow-step unique-flow-step-${id}`}>
+                        <span className="unique-flow-icon"><StepIcon size={16} /></span>
+                        <span className="unique-flow-label">{label}</span>
+                        <strong>{title}</strong>
+                        <small>{detail}</small>
+                      </div>
+                      {stepIndex < workflowSteps.length - 1 && (
+                        <ArrowRight className="unique-flow-arrow" size={15} aria-hidden="true" />
+                      )}
+                    </React.Fragment>
+                  ))}
+                </div>
+              )}
               <div className="unique-card-copy">
                 <h3>{title}</h3>
                 <p>{detail}</p>

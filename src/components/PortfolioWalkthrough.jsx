@@ -3,6 +3,7 @@ import { ArrowUpRight, BriefcaseBusiness, Mail, Play, RotateCcw, UserRound, X } 
 import { personalInfo } from '../data/personalInfo';
 import { projects } from '../data/projects';
 import { skillCategories } from '../data/skills';
+import { publicAsset } from '../utils/publicAsset';
 
 const introSlides = [
   {
@@ -10,7 +11,7 @@ const introSlides = [
     title: personalInfo.name,
     text: personalInfo.role,
     icon: UserRound,
-    image: "/assets/github-avatar.jpg",
+    image: publicAsset("assets/github-avatar.jpg"),
     imageAlt: `Portrait of ${personalInfo.name}`,
     detail: personalInfo.headline
   },
@@ -19,7 +20,7 @@ const introSlides = [
     title: "Business foundations, developer curiosity",
     text: "I began in Accounting, where accuracy and structured information matter.",
     icon: UserRound,
-    image: "/assets/profile.png",
+    image: publicAsset("assets/profile.png"),
     imageAlt: `Profile photo of ${personalInfo.name}`,
     detail: "CSE coursework and full-stack training turned that mindset toward building useful software."
   },
@@ -67,7 +68,7 @@ const closingSlides = [
     title: "A foundation built step by step",
     text: personalInfo.education.map(({ title }) => title).join(" · "),
     detail: personalInfo.education.map(({ title, institution }) => `${title} — ${institution}`).join(" | "),
-    image: "/assets/certificate-phitron-cse.png",
+    image: publicAsset("assets/certificate-phitron-cse.png"),
     imageAlt: "CSE Fundamentals with Phitron certificate",
     icon: BriefcaseBusiness
   },
